@@ -1,0 +1,57 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+.pytaro-woo-widget {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 9990;
+}
+
+.pytaro-woo-widget[hidden] {
+    display: none;
+}
+
+.pytaro-woo-widget__toggle {
+    display: table;
+    margin-left: auto;
+    padding: 10px 16px;
+    border: 1px solid #4e5672;
+    border-radius: 24px;
+    background: #20283c;
+    color: #fff;
+    cursor: pointer;
+    list-style: none;
+    font: 600 14px/1.4 system-ui, sans-serif;
+    box-shadow: 0 3px 14px #20283c35;
+}
+
+.pytaro-woo-widget__toggle::-webkit-details-marker {
+    display: none;
+}
+
+.pytaro-woo-widget__toggle:focus-visible {
+    outline: 2px solid #2c657f;
+    outline-offset: 3px;
+}
+
+.pytaro-woo-widget__close,
+.pytaro-woo-widget[open] .pytaro-woo-widget__open {
+    display: none;
+}
+
+.pytaro-woo-widget[open] .pytaro-woo-widget__close {
+    display: inline;
+}
+
+.pytaro-woo-widget__frame {
+    display: block;
+    width: min(380px, calc(100vw - 32px));
+    height: min(560px, calc(100vh - 78px));
+    height: min(560px, calc(100dvh - 78px));
+    margin-top: 8px;
+    border: 0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 6px 24px #20283c35;
+}
